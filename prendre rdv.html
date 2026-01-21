@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre Rendez-vous</title>
+    <style>
+        /* Page totalement blanche */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Style du bouton (lien déguisé) */
+        .btn-rdv {
+            padding: 16px 32px;
+            font-size: 18px;
+            text-decoration: none; /* Enlève le souligné du lien */
+            background-color: #FF1493;
+            color: #ffffff;
+            border-radius: 8px;
+            transition: transform 0.2s, background-color 0.3s;
+            font-weight: bold;
+        }
+
+        /* Petit effet au survol */
+        .btn-rdv:hover {
+            background-color: #333333;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://www.letribunaldunet.fr/wp-content/uploads/2017/09/8-1-610x456.jpg" class="btn-rdv">
+        Prendre rendez-vous
+    </a>
+
+</body>
+</html>
